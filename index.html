@@ -207,7 +207,7 @@
     <div class="entry">
       <div class="entry-head"><strong>Power Grid Anomaly Detection</strong> <span class="date">May 2026 – Jul 2026</span></div>
       <div class="entry-sub">Research Intern, Oak Ridge National Laboratory, mentored by <a href="https://www.ornl.gov/staff/massimiliano-lupo-pasini/">Dr. Massimiliano Lupo Pasini</a> and <a href="https://www.ornl.gov/staff/haoran-niu/">Dr. Haoran Niu</a></div>
-      <p>Implemented a temporal graph convolutional network (T-GCN) for anomaly detection in power grid data from the FNET/GridEye system, capturing spatial and temporal patterns in the measurements. Integrated the model into <a href="https://github.com/ORNL/HydraGNN">HydraGNN</a>, ORNL's open-source distributed PyTorch framework for multi-headed graph neural networks, and trained it across multiple GPUs to scale training on large grid datasets.</p>
+      <p>Worked on spatiotemporal graph learning for detecting wide-area disturbances in the power grid, using 10 Hz FNET/GridEye measurements from 107 sensors across the U.S. Ported a temporal graph convolutional network (T-GCN) forecaster into <a href="https://github.com/ORNL/HydraGNN">HydraGNN</a>, ORNL's open-source framework for scalable graph neural networks, through three merged pull requests (weighted edges and a masked loss for missing sensor data), and verified it matches the original model. With the spatial kernel now swappable, ran a controlled comparison of five message-passing backbones: GraphSAGE beat the original GCN choice (test R² 0.990 vs. 0.950, about 3× lower error). Also built a regional anomaly detector that flags spatially coherent groups of sensors where the forecast fails.</p>
     </div>
     <div class="entry">
       <div class="entry-head"><strong>Compiler Optimization</strong> <span class="date">Jul 2025 – Jan 2026</span></div>
@@ -265,7 +265,7 @@
     <h2>Skills</h2>
     <ul class="interests">
       <li><strong>Programming languages.</strong> Python, C/C++, Java, JavaScript, TypeScript, SQL, HTML/CSS</li>
-      <li><strong>Research areas.</strong> LLM security, adversarial ML, model fingerprinting, federated learning</li>
+      <li><strong>Research areas.</strong> LLM security, adversarial ML, model fingerprinting, federated learning, foundation model adaptation (PEFT)</li>
       <li><strong>Machine learning.</strong> PyTorch, PyTorch Geometric, DGL, TensorFlow, scikit-learn, YOLO</li>
       <li><strong>Privacy &amp; edge AI.</strong> Homomorphic encryption (TenSEAL), TensorRT, quantization, Jetson</li>
       <li><strong>Data &amp; experiments.</strong> NumPy, Pandas, Matplotlib, Weights &amp; Biases</li>
